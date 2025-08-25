@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To my little Hsuuuuuu☹</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(135deg, #434343, #000000);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+      color: #f5f5f5;
+    }
+    .container {
+      background: rgba(0, 0, 0, 0.6);
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.7);
+      animation: fadeIn 2s ease-in;
+    }
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+      color: #ff4e50;
+    }
+    p {
+      font-size: 1.2rem;
+      margin-bottom: 25px;
+      color: #e0e0e0;
+    }
+    .heart {
+      font-size: 4rem;
+      cursor: pointer;
+      animation: brokenHeart 1.5s infinite;
+    }
+    @keyframes brokenHeart {
+      0%, 100% { transform: scale(1); color: #ff4e50; }
+      50% { transform: scale(0.8); color: #b71c1c; }
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    button {
+      padding: 12px 25px;
+      font-size: 1rem;
+      border: none;
+      border-radius: 25px;
+      background: #ff4e50;
+      color: #fff;
+      cursor: pointer;
+      transition: 0.3s;
+      margin: 5px;
+    }
+    button:hover {
+      background: #ff7676;
+      transform: scale(1.05);
+    }
+    #noBtn {
+      position: relative;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>hiii</h1>
+    <p>kyanw nouk khr tot br mha ma shol tot pr wuu, nw, cx pho kgg tk mama hsu, forgive py ml ma lr :"(</p>
+    <div class="heart">🥺</div>
+    <br>
+    <button onclick="forgiveMe()">oky then😌💕</button>
+    <button id="noBtn" onmouseover="moveNoBtn()">NO😡</button>
+    <p id="response"></p>
+  </div>
+
+  <script>
+    let speed = 150;
+
+    function forgiveMe() {
+      document.getElementById("response").innerHTML = "yayyyyy! u da bestttt, ilysm😭 ";
+    }
+
+    function moveNoBtn() {
+      const noBtn = document.getElementById("noBtn");
+      const x = Math.floor(Math.random() * speed * 2) - speed;
+      const y = Math.floor(Math.random() * speed * 2) - speed;
+      noBtn.style.transform = `translate(${x}px, ${y}px)`;
+      speed += 50;
+    }
+  </script>
+</body>
+</html>
